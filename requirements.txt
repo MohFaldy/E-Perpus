@@ -31,7 +31,7 @@ packaging==25.0
 pillow==10.3.0
 psycopg2-binary==2.9.11
 pycparser==2.23
-Pygments==2.19.2
+Pygments==2.20.0
 PyMySQL==1.1.2
 pyotp==2.9.0
 pypng==0.20220715.0
